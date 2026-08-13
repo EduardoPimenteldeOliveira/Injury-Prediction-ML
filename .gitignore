@@ -1,0 +1,25 @@
+# Ambientes virtuais
+venv/
+env/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Estado intermediário do pipeline (gerado ao rodar o notebook 01, pode ser grande)
+data/pipeline_state.pkl
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Ambientes de IDE
+.vscode/
+.idea/
